@@ -2,6 +2,12 @@
 
 Vimflow 面向桌面版 Obsidian，要求 Obsidian 1.13.0 或更新版本。
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="media/workspace-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="media/workspace-light.svg" />
+  <img alt="Obsidian 工作区中的 Vimflow 定位提示预览（示意笔记）" src="media/workspace-light.svg" width="100%" />
+</picture>
+
 ## 安装
 
 手动安装步骤见 [README 的 Installation](../README.md#installation)。也可以通过 BRAT 添加 `Async23/obsidian-vimflow`。

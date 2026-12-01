@@ -5,7 +5,7 @@
 [![Obsidian](https://img.shields.io/badge/Obsidian-1.13%2B-7C3AED?logo=obsidian&logoColor=white)](manifest.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
-**English** · [简体中文使用说明](docs/guide.md)
+**English** · [简体中文](docs/guide.md)
 
 Vimium-style keyboard navigation for Obsidian, with frame-driven continuous scrolling and letter hints for links and workspace controls.
 
@@ -57,7 +57,7 @@ Add `Async23/obsidian-vimflow` in the [BRAT](https://github.com/TfTHacker/obsidi
 
 ## Documentation & Links
 
-- [中文使用说明与完整快捷键](docs/guide.md)
+- [Chinese user guide & full shortcut reference](docs/guide.md)
 - [Development and contributing](CONTRIBUTING.md)
 - [Report an issue](https://github.com/Async23/obsidian-vimflow/issues)
 
